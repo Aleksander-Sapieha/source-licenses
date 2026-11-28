@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    background-color: #f4f4f9;
+}
+h1, h2 {
+    color: #333;
+}
+.license-module {
+    margin-bottom: 1rem;
+}
+input[type="text"], input[type="date"] {
+    padding: 0.3rem;
+    width: 250px;
+}
+.license-output {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    margin-top: 1rem;
+    white-space: pre-wrap;
+}
+button {
+    padding: 0.5rem 1rem;
+    margin-top: 1rem;
+    margin-right: 0.5rem;
+    cursor: pointer;
+}
